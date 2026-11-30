@@ -62,3 +62,17 @@ a {
     text-align: center;
     font-weight: bold;
 }
+
+.period {
+    font-size: 14px;
+    text-align: center;
+    font-weight: bold;
+    color: white;
+}
+.group
+{
+    font-size: 14px;
+    text-align: center;
+    font-weight: bold;
+    color: white;
+}
