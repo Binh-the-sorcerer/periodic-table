@@ -1,0 +1,64 @@
+html {
+    background: #222222;
+    background-attachment: fixed;
+    line-height: 5px;
+}
+body {
+    font-family: Cabin, sans-serif;
+    text-align: center;
+    color: #000000;
+    line-height: 5px;
+}
+button {
+    border: none;
+    font-weight: bold;
+    padding: 5 5 5 5;
+    font-family: Cabin, sans-serif;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 3px;
+    width: 73px;
+    height: 73px;
+    text-align: center;
+    line-height: 13px;
+}
+a {
+    text-decoration: none;
+    color: #3CB371;
+}
+
+.nonmetal {
+    background: #2A4165;
+    color: #ffffff;
+}
+
+.noble-gas {
+    background: #623842;
+    color: #ffffff;
+}
+
+.metal {
+    background: #244D57;
+    color: #ffffff;
+}
+.atomic-number {
+    font-size: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+.symbol {
+    font-size: 20px;
+    text-align: center;
+    font-weight: bold;
+    line-height: 19px;
+}
+.name {
+    font-size: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+.atomic-mass {
+    font-size: 10px;
+    text-align: center;
+    font-weight: bold;
+}
